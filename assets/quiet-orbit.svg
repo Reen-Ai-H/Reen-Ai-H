@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 280" role="img" aria-labelledby="title desc">
+  <title id="title">Quiet Orbit</title>
+  <desc id="desc">A slow-moving colored point travels along a line connecting writing, agents, and local-first tools.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F6F8FF"/>
+      <stop offset="0.55" stop-color="#FFFDF9"/>
+      <stop offset="1" stop-color="#F8F4FF"/>
+    </linearGradient>
+    <linearGradient id="route" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2F5BFF"/>
+      <stop offset="0.48" stop-color="#F28C45"/>
+      <stop offset="1" stop-color="#9B5DE5"/>
+    </linearGradient>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <path id="routePath" d="M54 202 C270 76 456 248 698 154 S1134 78 1546 184"/>
+  </defs>
+
+  <rect x="8" y="8" width="1584" height="264" rx="28" fill="url(#paper)"/>
+  <path d="M54 202 C270 76 456 248 698 154 S1134 78 1546 184" fill="none" stroke="#DDE4F4" stroke-width="18" opacity="0.55"/>
+  <path d="M54 202 C270 76 456 248 698 154 S1134 78 1546 184" fill="none" stroke="url(#route)" stroke-width="5" stroke-linecap="round"/>
+
+  <circle cx="54" cy="202" r="11" fill="#2F5BFF"/>
+  <circle cx="698" cy="154" r="11" fill="#F28C45"/>
+  <circle cx="1546" cy="184" r="11" fill="#9B5DE5"/>
+
+  <circle r="13" fill="#FFFFFF" stroke="#0F172A" stroke-width="3" filter="url(#glow)">
+    <animateMotion dur="9s" repeatCount="indefinite" rotate="auto">
+      <mpath href="#routePath"/>
+    </animateMotion>
+  </circle>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+    <text x="72" y="74" fill="#71809B" font-size="20" letter-spacing="4">MAOYUAN ZHU / REEN</text>
+    <text x="72" y="128" fill="#0F172A" font-size="38" font-weight="700">writing</text>
+    <text x="274" y="128" fill="#2F5BFF" font-size="38" font-weight="700">· agents</text>
+    <text x="495" y="128" fill="#F28C45" font-size="38" font-weight="700">· local-first</text>
+    <text x="72" y="238" fill="#71809B" font-size="17" letter-spacing="1.2">make it useful · keep it human · leave a clear trail</text>
+  </g>
+</svg>
