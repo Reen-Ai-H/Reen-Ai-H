@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 360" role="img" aria-labelledby="title desc">
+  <title id="title">reen_skills — 个人 Agent Skills 集合</title>
+  <desc id="desc">A creative technology project card for a reusable personal Agent Skills collection.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#18283f"/>
+      <stop offset="0.48" stop-color="#592c58"/>
+      <stop offset="1" stop-color="#d16c82"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101c31"/>
+      <stop offset="1" stop-color="#25233c"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="18" flood-color="#000" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="360" rx="30" fill="url(#bg)"/>
+  <path d="M0 310 C230 200 390 350 620 260 S860 180 1030 236" fill="none" stroke="#ffc0cd" stroke-opacity="0.18" stroke-width="2"/>
+  <path d="M0 332 C220 222 390 372 628 282 S862 202 1030 258" fill="none" stroke="#b7d5ff" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="62" y="62" fill="#f9c0cc" font-family="Inter, PingFang SC, Hiragino Sans GB, sans-serif" font-size="18" letter-spacing="4">PROJECT 03  /  AGENT WORKFLOW</text>
+  <text x="62" y="145" fill="#ffffff" font-family="Inter, PingFang SC, Hiragino Sans GB, sans-serif" font-size="51" font-weight="700">reen_skills</text>
+  <text x="62" y="201" fill="#ffe5eb" font-family="Inter, PingFang SC, Hiragino Sans GB, sans-serif" font-size="25">个人 Agent Skills 集合</text>
+  <text x="62" y="244" fill="#f0ddea" font-family="Inter, PingFang SC, Hiragino Sans GB, sans-serif" font-size="17">把写作、研究、教学与原型经验变成可复用模块。</text>
+  <text x="62" y="321" fill="#f9c0cc" font-family="Space Mono, Menlo, monospace" font-size="16" letter-spacing="1">CODEX   ·   CLAUDE CODE   ·   REUSABLE</text>
+  <rect x="1002" y="18" width="580" height="324" rx="25" fill="url(#panel)" filter="url(#shadow)"/>
+  <text x="1044" y="62" fill="#f9c0cc" font-family="Space Mono, Menlo, monospace" font-size="17" letter-spacing="3">SKILL INDEX  /  12</text>
+  <g font-family="Space Mono, Menlo, monospace" font-size="16">
+    <rect x="1044" y="95" width="150" height="48" rx="12" fill="#244c67"/><text x="1065" y="125" fill="#c9f5ed">AIHOT</text>
+    <rect x="1210" y="95" width="164" height="48" rx="12" fill="#6d426f"/><text x="1231" y="125" fill="#ffe0e8">RESEARCH</text>
+    <rect x="1390" y="95" width="145" height="48" rx="12" fill="#a85975"/><text x="1411" y="125" fill="#fff1f4">WRITING</text>
+    <rect x="1044" y="159" width="178" height="48" rx="12" fill="#354d7f"/><text x="1065" y="189" fill="#dce8ff">PROTOTYPE</text>
+    <rect x="1238" y="159" width="153" height="48" rx="12" fill="#286a68"/><text x="1259" y="189" fill="#d9fff2">TEACHING</text>
+    <rect x="1407" y="159" width="128" height="48" rx="12" fill="#7c4a60"/><text x="1428" y="189" fill="#ffe7ee">LEADER</text>
+    <rect x="1044" y="223" width="198" height="48" rx="12" fill="#453e74"/><text x="1065" y="253" fill="#e4ddff">FRONTEND</text>
+    <rect x="1258" y="223" width="138" height="48" rx="12" fill="#75405f"/><text x="1279" y="253" fill="#ffe1ec">GRILLING</text>
+    <rect x="1412" y="223" width="123" height="48" rx="12" fill="#28606b"/><text x="1433" y="253" fill="#dcfff7">TUTOR</text>
+  </g>
+  <text x="1044" y="313" fill="#acb8d4" font-family="Inter, PingFang SC, Hiragino Sans GB, sans-serif" font-size="16">small files · sharp habits · better loops</text>
+</svg>

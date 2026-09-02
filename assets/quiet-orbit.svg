@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 280" role="img" aria-labelledby="title desc">
-  <title id="title">问题、产品与验证</title>
-  <desc id="desc">一个缓慢移动的光点沿着连接问题、产品和验证的路径前进。</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 330" role="img" aria-labelledby="title desc">
+  <title id="title">Reen 的三个项目路线</title>
+  <desc id="desc">一个移动光点沿着叙脉、MacWin 和 reen_skills 三个项目节点前进。</desc>
   <defs>
     <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#F6F8FF"/>
-      <stop offset="0.55" stop-color="#FFFDF9"/>
-      <stop offset="1" stop-color="#F8F4FF"/>
+      <stop offset="0" stop-color="#F5F8FF"/>
+      <stop offset="0.52" stop-color="#FFFDF8"/>
+      <stop offset="1" stop-color="#F8F2FF"/>
     </linearGradient>
     <linearGradient id="route" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#2F5BFF"/>
@@ -19,28 +19,32 @@
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
-    <path id="routePath" d="M54 190 C270 72 456 238 698 148 S1134 72 1546 178"/>
+    <path id="projectRoute" d="M86 238 C272 108 458 264 800 164 S1258 88 1514 224"/>
   </defs>
 
-  <rect x="8" y="8" width="1584" height="264" rx="28" fill="url(#paper)"/>
-  <path d="M54 190 C270 72 456 238 698 148 S1134 72 1546 178" fill="none" stroke="#DDE4F4" stroke-width="18" opacity="0.55"/>
-  <path d="M54 190 C270 72 456 238 698 148 S1134 72 1546 178" fill="none" stroke="url(#route)" stroke-width="5" stroke-linecap="round"/>
+  <rect x="8" y="8" width="1584" height="314" rx="28" fill="url(#paper)"/>
+  <text x="74" y="70" fill="#71809B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" letter-spacing="5">REEN / 正在推进</text>
+  <text x="74" y="116" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="32" font-weight="700">把问题做成项目，再把项目交给真实使用</text>
 
-  <circle cx="54" cy="190" r="11" fill="#2F5BFF"/>
-  <circle cx="698" cy="148" r="11" fill="#F28C45"/>
-  <circle cx="1546" cy="178" r="11" fill="#9B5DE5"/>
+  <path d="M86 238 C272 108 458 264 800 164 S1258 88 1514 224" fill="none" stroke="#DDE4F4" stroke-width="18" opacity="0.58"/>
+  <path d="M86 238 C272 108 458 264 800 164 S1258 88 1514 224" fill="none" stroke="url(#route)" stroke-width="5" stroke-linecap="round"/>
 
-  <circle r="13" fill="#FFFFFF" stroke="#0F172A" stroke-width="3" filter="url(#glow)">
-    <animateMotion dur="10s" repeatCount="indefinite" rotate="auto">
-      <mpath href="#routePath"/>
+  <circle cx="86" cy="238" r="12" fill="#2F5BFF"/>
+  <circle cx="800" cy="164" r="12" fill="#F28C45"/>
+  <circle cx="1514" cy="224" r="12" fill="#9B5DE5"/>
+
+  <circle r="14" fill="#FFFFFF" stroke="#0F172A" stroke-width="3" filter="url(#glow)">
+    <animateMotion dur="11s" repeatCount="indefinite" rotate="auto">
+      <mpath href="#projectRoute"/>
     </animateMotion>
   </circle>
 
   <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
-    <text x="72" y="70" fill="#71809B" font-size="20" letter-spacing="5">REEN</text>
-    <text x="72" y="125" fill="#2F5BFF" font-size="38" font-weight="700">问题</text>
-    <text x="665" y="105" fill="#F28C45" font-size="38" font-weight="700">产品</text>
-    <text x="1430" y="130" fill="#9B5DE5" font-size="38" font-weight="700">验证</text>
-    <text x="72" y="238" fill="#71809B" font-size="17" letter-spacing="1.2">理解问题 · 做成产品 · 留下证据</text>
+    <text x="86" y="198" fill="#2F5BFF" font-size="38" font-weight="700">叙脉</text>
+    <text x="86" y="278" fill="#71809B" font-size="18">写作与作品记忆</text>
+    <text x="770" y="120" fill="#F28C45" font-size="38" font-weight="700">MacWin</text>
+    <text x="770" y="202" fill="#71809B" font-size="18">系统工具与恢复</text>
+    <text x="1350" y="184" fill="#9B5DE5" font-size="38" font-weight="700">reen_skills</text>
+    <text x="1350" y="264" fill="#71809B" font-size="18">Agent 工作流集合</text>
   </g>
 </svg>
