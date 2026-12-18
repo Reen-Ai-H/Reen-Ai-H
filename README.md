@@ -4,6 +4,8 @@
 
 <h1>Reen</h1>
 
+<a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=21&duration=2800&pause=900&color=F07F9A&center=true&vCenter=true&width=760&height=50&lines=Product+Manager;AI+Agent+Builder;Python+Analysis;Zephyr+Mind+Yearn" alt="Product Manager · AI Agent Builder · Python Analysis · Zephyr Mind Yearn"></a>
+
 <p>AI 产品经理 · AI Agent Builder · 创作者</p>
 
 <p>
@@ -28,17 +30,41 @@
 
 ### 叙脉 · 长篇写作的上下文与作品记忆
 
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/Reen-Ai-H/novelagent-xumai"><img src="./assets/project-xumai-card.png" alt="叙脉项目卡片" width="100%"></a>
+    </td>
+  </tr>
+</table>
+
 帮助创作者管理长篇作品中的人物、设定、情节和写作上下文，让 AI 在更长的创作过程中保持连贯。
 
 [查看叙脉 →](https://github.com/Reen-Ai-H/novelagent-xumai)
 
 ### MacWin · 可解释的系统迁移工具
 
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/Reen-Ai-H/macwin"><img src="./assets/project-macwin-card.png" alt="MacWin 项目卡片" width="100%"></a>
+    </td>
+  </tr>
+</table>
+
 让系统迁移过程可解释、可验证、可恢复，减少迁移中的不确定性，让每一步都更安心。
 
 [查看 MacWin →](https://github.com/Reen-Ai-H/macwin)
 
 ### reen_skills · 可复用的工作流经验
+
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/Reen-Ai-H/reen_skills"><img src="./assets/project-reen-skills-card.png" alt="reen_skills 项目卡片" width="100%"></a>
+    </td>
+  </tr>
+</table>
 
 整理写作、研究、教学与 Agent 工作中的方法，把一次次实践沉淀成可以复用的技能。
 
